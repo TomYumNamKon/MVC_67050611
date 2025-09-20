@@ -1,0 +1,12 @@
+id,name,credit,teacher,prerequisiteId,maxSeats,enrolled
+90690001,GE English I,3,T.Alice,,50,10
+90690002,GE English II,3,T.Alice,90690001,50,5
+05500001,Intro Programming,3,Dr.Bob,,80,60
+05500002,OOP,3,Dr.Bob,05500001,60,55
+05500003,Discrete Math,3,Dr.Chan,,60,40
+05500004,Web Dev,3,Dr.Dee,05500002,30,35
+05500005,Data Structures,3,Dr.Eve,05500002,40,35
+05500006,Computer Networks,3,Dr.Fo,, -1,70
+05500007,Database Systems,3,Dr.Gin,05500002,45,44
+05500008,Human-Computer Interaction,3,Dr.Hue,,35,10
+90690003,GE Art Appreciation,2,T.Ivy,,25,24
